@@ -351,152 +351,25 @@
         // ==========================================
         const MENU_ITEMS = [
             // ＜通常メニュー＞
-            {
-                id: 'reg_1',
-                category: 'regular',
-                name: 'ポセイ丼',
-                price: 45000,
-                effect: '食料50%回復',
-                tag: null
-            },
-            {
-                id: 'reg_2',
-                category: 'regular',
-                name: 'ポセイDONの天然水',
-                price: 45000,
-                effect: '水分50%回復',
-                tag: null
-            },
-            {
-                id: 'reg_3',
-                category: 'regular',
-                name: '鐘が鳴る前の最後の晩餐と死神の吐息ソーダ',
-                price: 31000,
-                effect: '食料・水分20%回復',
-                tag: null
-            },
-            {
-                id: 'reg_4',
-                category: 'regular',
-                name: 'トレントのブッシュ・ド・ノエル＆搾りたて樹液ジュース',
-                price: 31000,
-                effect: '食料・水分20%回復',
-                tag: { text: 'Xmas限定', color: 'bg-emerald-100 text-emerald-700 border-emerald-200' }
-            },
-            {
-                id: 'reg_5',
-                category: 'regular',
-                name: '3年目の春、桜の木の下でGOODEND♡ランチBOXとフラグ成功いちごミルク',
-                price: 60000,
-                effect: '食料・水分25%回復・ストレス15%回復・疲れにくさ60s',
-                tag: null
-            },
-            {
-                id: 'reg_6',
-                category: 'regular',
-                name: 'ワイバーンの姿焼き＆アフロビール',
-                price: 100000,
-                effect: '食料・水分50%回復',
-                tag: null
-            },
-            {
-                id: 'reg_7',
-                category: 'regular',
-                name: 'フェニックスの爆盛りチキンカレーとフェニドリ',
-                price: 250000,
-                effect: '食料・水分80%回復',
-                tag: null
-            },
-            {
-                id: 'reg_8',
-                category: 'regular',
-                name: 'ピーチスライムの回復ポーション',
-                price: 20000,
-                effect: 'ストレス15%回復',
-                tag: null
-            },
-            {
-                id: 'reg_9',
-                category: 'regular',
-                name: '1UPメロンクリームソーダ',
-                price: 35000,
-                effect: '水分30%回復・ストレス15%回復',
-                tag: { text: '土日祝日限定', color: 'bg-sky-100 text-sky-700 border-sky-200' }
-            },
+            { id: 'reg_1', category: 'regular', name: 'ポセイ丼', price: 45000, effect: '食料50%回復', tag: null },
+            { id: 'reg_2', category: 'regular', name: 'ポセイDONの天然水', price: 45000, effect: '水分50%回復', tag: null },
+            { id: 'reg_3', category: 'regular', name: '鐘が鳴る前の最後の晩餐と死神の吐息ソーダ', price: 31000, effect: '食料・水分20%回復', tag: null },
+            { id: 'reg_4', category: 'regular', name: 'トレントのブッシュ・ド・ノエル＆搾りたて樹液ジュース', price: 31000, effect: '食料・水分20%回復', tag: { text: 'Xmas限定', color: 'bg-emerald-100 text-emerald-700 border-emerald-200' } },
+            { id: 'reg_5', category: 'regular', name: '3年目の春、桜の木の下でGOODEND♡ランチBOXとフラグ成功いちごミルク', price: 60000, effect: '食料・水分25%回復・ストレス15%回復・疲れにくさ60s', tag: null },
+            { id: 'reg_6', category: 'regular', name: 'ワイバーンの姿焼き＆アフロビール', price: 100000, effect: '食料・水分50%回復', tag: null },
+            { id: 'reg_7', category: 'regular', name: 'フェニックスの爆盛りチキンカレーとフェニドリ', price: 250000, effect: '食料・水分80%回復', tag: null },
+            { id: 'reg_8', category: 'regular', name: 'ピーチスライムの回復ポーション', price: 20000, effect: 'ストレス15%回復', tag: null },
+            { id: 'reg_9', category: 'regular', name: '1UPメロンクリームソーダ', price: 35000, effect: '水分30%回復・ストレス15%回復', tag: { text: '土日祝日限定', color: 'bg-sky-100 text-sky-700 border-sky-200' } },
 
             // ＜週末・限定メニュー（MUSIC & KARAOKE MENU）＞
-            {
-                id: 'lim_1',
-                category: 'limited',
-                track: 'TRACK 01',
-                name: '天体缶測',
-                price: 50000,
-                effect: '水分+25%・自然回復30s/疲れにくい120s/酔い',
-                tag: { text: '週末・限定', color: 'bg-purple-100 text-purple-700 border-purple-200' }
-            },
-            {
-                id: 'lim_2',
-                category: 'limited',
-                track: 'TRACK 02',
-                name: 'エレクトリック・コカボム',
-                price: 50000,
-                effect: '水分+40%・疲れにくい120s/酔い',
-                tag: { text: '週末・限定', color: 'bg-purple-100 text-purple-700 border-purple-200' }
-            },
-            {
-                id: 'lim_3',
-                category: 'limited',
-                track: 'TRACK 03',
-                name: '限界タワー・レモンサワー',
-                price: 50000,
-                effect: '水分+40%・自然回復30s/酔い',
-                tag: { text: '週末・限定', color: 'bg-purple-100 text-purple-700 border-purple-200' }
-            },
-            {
-                id: 'lim_4',
-                category: 'limited',
-                track: 'TRACK 04',
-                name: 'デス・テキーラショット',
-                price: 20000,
-                effect: '水分+10%・ストレス-10%',
-                tag: { text: 'DANGER', color: 'bg-rose-100 text-rose-700 border-rose-200' }
-            },
-            {
-                id: 'lim_5',
-                category: 'limited',
-                track: 'TRACK 05',
-                name: 'butterfly',
-                price: 50000,
-                effect: '水分+25%・自然回復30s/疲れにくい120s/酔い',
-                tag: { text: '週末・限定', color: 'bg-purple-100 text-purple-700 border-purple-200' }
-            },
-            {
-                id: 'lim_6',
-                category: 'limited',
-                track: 'TRACK 06',
-                name: 'サプライズフルーツブーケ',
-                price: 45000,
-                effect: '食料+25%・自然回復10s/疲れにくい120s',
-                tag: { text: '週末・限定', color: 'bg-purple-100 text-purple-700 border-purple-200' }
-            },
-            {
-                id: 'lim_7',
-                category: 'limited',
-                track: 'TRACK 07',
-                name: '熱唱！ブロッコリーマイクのチーズフリット',
-                price: 50000,
-                effect: '食料+40%・疲れにくい120s',
-                tag: { text: '週末・限定', color: 'bg-purple-100 text-purple-700 border-purple-200' }
-            },
-            {
-                id: 'lim_8',
-                category: 'limited',
-                track: 'TRACK 08',
-                name: '徹夜組のシェア・マウンテンポテト',
-                price: 50000,
-                effect: '食料+40%・自然回復30s',
-                tag: { text: '週末・限定', color: 'bg-purple-100 text-purple-700 border-purple-200' }
-            }
+            { id: 'lim_1', category: 'limited', track: 'TRACK 01', name: '天体缶測', price: 50000, effect: '水分+25%・自然回復30s/疲れにくい120s/酔い', tag: { text: '週末・限定', color: 'bg-purple-100 text-purple-700 border-purple-200' } },
+            { id: 'lim_2', category: 'limited', track: 'TRACK 02', name: 'エレクトリック・コカボム', price: 50000, effect: '水分+40%・疲れにくい120s/酔い', tag: { text: '週末・限定', color: 'bg-purple-100 text-purple-700 border-purple-200' } },
+            { id: 'lim_3', category: 'limited', track: 'TRACK 03', name: '限界タワー・レモンサワー', price: 50000, effect: '水分+40%・自然回復30s/酔い', tag: { text: '週末・限定', color: 'bg-purple-100 text-purple-700 border-purple-200' } },
+            { id: 'lim_4', category: 'limited', track: 'TRACK 04', name: 'デス・テキーラショット', price: 20000, effect: '水分+10%・ストレス-10%', tag: { text: 'DANGER', color: 'bg-rose-100 text-rose-700 border-rose-200' } },
+            { id: 'lim_5', category: 'limited', track: 'TRACK 05', name: 'butterfly', price: 50000, effect: '水分+25%・自然回復30s/疲れにくい120s/酔い', tag: { text: '週末・限定', color: 'bg-purple-100 text-purple-700 border-purple-200' } },
+            { id: 'lim_6', category: 'limited', track: 'TRACK 06', name: 'サプライズフルーツブーケ', price: 45000, effect: '食料+25%・自然回復10s/疲れにくい120s', tag: { text: '週末・限定', color: 'bg-purple-100 text-purple-700 border-purple-200' } },
+            { id: 'lim_7', category: 'limited', track: 'TRACK 07', name: '熱唱！ブロッコリーマイクのチーズフリット', price: 50000, effect: '食料+40%・疲れにくい120s', tag: { text: '週末・限定', color: 'bg-purple-100 text-purple-700 border-purple-200' } },
+            { id: 'lim_8', category: 'limited', track: 'TRACK 08', name: '徹夜組のシェア・マウンテンポテト', price: 50000, effect: '食料+40%・自然回復30s', tag: { text: '週末・限定', color: 'bg-purple-100 text-purple-700 border-purple-200' } }
         ];
 
         // ==========================================
@@ -693,6 +566,13 @@
             updateSummary();
         }
 
+        function clearSingleItem(id) {
+            if (!quantities[id]) return;
+            quantities[id] = 0;
+            renderMenu();
+            updateSummary();
+        }
+
         function resetQuantities() {
             MENU_ITEMS.forEach(item => quantities[item.id] = 0);
             document.getElementById('discount-rate').value = '0';
@@ -732,8 +612,13 @@
                                 <div class="font-bold text-slate-800 truncate">${item.track ? `[${item.track}] ` : ''}${item.name}</div>
                                 <div class="text-slate-400 mt-0.5">${formatCurrency(item.price)} × ${q}</div>
                             </div>
-                            <div class="font-extrabold text-slate-800 shrink-0">
-                                ${formatCurrency(lineTotal)}
+                            <div class="flex items-center gap-2 shrink-0">
+                                <span class="font-extrabold text-slate-800">${formatCurrency(lineTotal)}</span>
+                                <button type="button" onclick="clearSingleItem('${item.id}')"
+                                    class="w-6 h-6 rounded-lg flex items-center justify-center text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition"
+                                    title="この商品をクリア" aria-label="この商品をクリア">
+                                    ✕
+                                </button>
                             </div>
                         </div>
                     `;
@@ -760,7 +645,6 @@
         // Quick user name suggestion chips
         function renderUserSuggestions() {
             const container = document.getElementById('user-suggestions');
-            // Extract unique usernames ordered by most recent
             const seen = new Set();
             const recentUsers = [];
             for (const order of orderHistory) {
@@ -882,7 +766,6 @@
 
             const textToCopy = lines.join('\n');
 
-            // Copy using textarea fallback for iframe compatibility
             const textarea = document.createElement('textarea');
             textarea.value = textToCopy;
             textarea.style.position = 'fixed';
@@ -954,7 +837,6 @@
         }
 
         function renderHistoryView() {
-            // Update KPIs
             const totalSales = orderHistory.reduce((sum, o) => sum + o.total, 0);
             const uniqueUsers = new Set(orderHistory.map(o => o.customerName));
             
@@ -971,7 +853,6 @@
             const searchQuery = document.getElementById('user-search').value.trim().toLowerCase();
             const sortMode = document.getElementById('user-sort').value;
 
-            // Group orders by customerName
             const userMap = new Map();
             orderHistory.forEach(order => {
                 const name = order.customerName || 'ゲスト';
@@ -1002,12 +883,11 @@
                 !searchQuery || u.name.toLowerCase().includes(searchQuery)
             );
 
-            // Sort
             usersList.sort((a, b) => {
                 if (sortMode === 'totalDesc') return b.totalSpent - a.totalSpent;
                 if (sortMode === 'countDesc') return b.orderCount - a.orderCount;
                 if (sortMode === 'nameAsc') return a.name.localeCompare(b.name, 'ja');
-                return new Date(b.lastVisit) - new Date(a.lastVisit); // 'recent'
+                return new Date(b.lastVisit) - new Date(a.lastVisit);
             });
 
             if (usersList.length === 0) {
@@ -1021,7 +901,6 @@
             }
 
             container.innerHTML = usersList.map(user => {
-                // Find favorite item
                 let favItem = '-';
                 let maxQty = 0;
                 for (const [itemName, qty] of Object.entries(user.itemCounts)) {
@@ -1035,7 +914,6 @@
 
                 return `
                     <div class="rounded-2xl border border-slate-200/90 bg-white overflow-hidden transition-all shadow-2xs">
-                        <!-- User Summary Header (Clickable to expand) -->
                         <div onclick="toggleUserExpand('${escapeHtml(user.name)}')" class="p-4 sm:p-5 cursor-pointer hover:bg-slate-50/80 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                             <div class="flex items-center gap-3.5">
                                 <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-sky-500 to-indigo-600 text-white font-black text-base flex items-center justify-center shrink-0 shadow-sm">
@@ -1064,7 +942,6 @@
                             </div>
                         </div>
 
-                        <!-- Expanded Order Details for this User -->
                         ${isExpanded ? `
                             <div class="bg-slate-50/90 border-t border-slate-100 p-4 sm:p-5 space-y-3">
                                 <div class="flex items-center justify-between">
