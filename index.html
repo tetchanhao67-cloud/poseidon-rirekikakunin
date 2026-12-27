@@ -632,21 +632,41 @@
                                 </div>
                             </div>
 
-                            <!-- Quantity Controls (Matches reference image layout) -->
-                            <div class="flex items-center justify-end gap-2 self-end sm:self-center shrink-0">
+                            <!-- Quantity Controls (-10, -5, −, [0], ＋, +5, +10) -->
+                            <div class="flex items-center justify-end gap-1 sm:gap-1.5 self-end sm:self-center shrink-0">
+                                <button type="button" onclick="updateQty('${item.id}', -10)" 
+                                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center border border-sky-200 bg-sky-50/60 text-sky-700 hover:bg-sky-100 active:scale-95 transition font-bold text-xs sm:text-sm select-none"
+                                    aria-label="数量を10減らす">
+                                    -10
+                                </button>
+                                <button type="button" onclick="updateQty('${item.id}', -5)" 
+                                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center border border-sky-200 bg-sky-50/60 text-sky-700 hover:bg-sky-100 active:scale-95 transition font-bold text-xs sm:text-sm select-none"
+                                    aria-label="数量を5減らす">
+                                    -5
+                                </button>
                                 <button type="button" onclick="updateQty('${item.id}', -1)" 
-                                    class="w-10 h-10 rounded-xl flex items-center justify-center border border-sky-200 bg-sky-50/60 text-sky-700 hover:bg-sky-100 active:scale-95 transition font-bold text-lg select-none"
-                                    aria-label="数量を減らす">
+                                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center border border-sky-200 bg-sky-50/60 text-sky-700 hover:bg-sky-100 active:scale-95 transition font-bold text-base sm:text-lg select-none"
+                                    aria-label="数量を1減らす">
                                     −
                                 </button>
                                 <input type="number" min="0" max="999" value="${qty}" 
                                     onchange="setQty('${item.id}', this.value)"
                                     onfocus="this.select()"
-                                    class="w-14 h-10 text-center font-bold text-sm sm:text-base bg-white border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-sky-500/40 focus:border-sky-500">
+                                    class="w-12 sm:w-14 h-9 sm:h-10 text-center font-bold text-sm sm:text-base bg-white border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-sky-500/40 focus:border-sky-500">
                                 <button type="button" onclick="updateQty('${item.id}', 1)" 
-                                    class="w-10 h-10 rounded-xl flex items-center justify-center border border-sky-200 bg-sky-50/60 text-sky-700 hover:bg-sky-100 active:scale-95 transition font-bold text-lg select-none"
-                                    aria-label="数量を増やす">
+                                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center border border-sky-200 bg-sky-50/60 text-sky-700 hover:bg-sky-100 active:scale-95 transition font-bold text-base sm:text-lg select-none"
+                                    aria-label="数量を1増やす">
                                     ＋
+                                </button>
+                                <button type="button" onclick="updateQty('${item.id}', 5)" 
+                                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center border border-sky-200 bg-sky-50/60 text-sky-700 hover:bg-sky-100 active:scale-95 transition font-bold text-xs sm:text-sm select-none"
+                                    aria-label="数量を5増やす">
+                                    +5
+                                </button>
+                                <button type="button" onclick="updateQty('${item.id}', 10)" 
+                                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center border border-sky-200 bg-sky-50/60 text-sky-700 hover:bg-sky-100 active:scale-95 transition font-bold text-xs sm:text-sm select-none"
+                                    aria-label="数量を10増やす">
+                                    +10
                                 </button>
                             </div>
 
